@@ -63,7 +63,8 @@ footer a{color:inherit;min-height:44px;display:inline-flex;align-items:center}
 main{max-width:680px;margin:0 auto;padding:48px 16px 32px}
 h2{font-size:19px;margin:0 0 8px;color:var(--candy-ink)}
 section+section{margin-top:32px}
-main a{display:inline-block;min-height:44px;line-height:44px}</style>
+main a{display:inline-block;min-height:44px;line-height:44px}.reels{max-width:680px;margin:0 auto;padding:48px 16px 0}.reels div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.reels video{width:100%;height:auto;aspect-ratio:9/16;border-radius:14px;background:var(--night);display:block}
+</style>
 </head>
 <body>
 <header>
@@ -76,6 +77,10 @@ main a{display:inline-block;min-height:44px;line-height:44px}</style>
 </div>
 </header>
 <div class="shots"><picture><source type="image/avif" srcset="img/kr-1.avif"><source type="image/webp" srcset="img/kr-1.webp"><img src="img/kr-1.jpg" width="506" height="1100" alt="2000년대 디카가 된 아이폰" decoding="async" fetchpriority="high"></picture><picture><source type="image/avif" srcset="img/kr-2.avif"><source type="image/webp" srcset="img/kr-2.webp"><img src="img/kr-2.jpg" width="506" height="1100" alt="찍히는 친구도 바깥 화면을 보며 포즈" decoding="async" loading="lazy"></picture><picture><source type="image/avif" srcset="img/kr-3.avif"><source type="image/webp" srcset="img/kr-3.webp"><img src="img/kr-3.jpg" width="506" height="1100" alt="일곱 가지 카메라 외형" decoding="async" loading="lazy"></picture><picture><source type="image/avif" srcset="img/kr-6.avif"><source type="image/webp" srcset="img/kr-6.webp"><img src="img/kr-6.jpg" width="506" height="1100" alt="스티커와 펜으로 꾸미기" decoding="async" loading="lazy"></picture></div>
+<section class="reels">
+<h2>15초 영상</h2>
+<div><video controls muted playsinline preload="none" width="720" height="1280" poster="video/ko-1.jpg" src="video/ko-1.mp4" aria-label="아이폰이 2000년대 디카로 바뀌는 영상"></video><video controls muted playsinline preload="none" width="720" height="1280" poster="video/ko-2.jpg" src="video/ko-2.mp4" aria-label="친구랑 네컷을 찍고 꾸미는 영상"></video></div>
+</section>
 <main>
 <section lang="ko">
 <h2>고객 지원</h2>

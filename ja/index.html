@@ -63,7 +63,8 @@ footer a{color:inherit;min-height:44px;display:inline-flex;align-items:center}
 main{max-width:680px;margin:0 auto;padding:48px 16px 32px}
 h2{font-size:19px;margin:0 0 8px;color:var(--candy-ink)}
 section+section{margin-top:32px}
-main a{display:inline-block;min-height:44px;line-height:44px}</style>
+main a{display:inline-block;min-height:44px;line-height:44px}.reels{max-width:680px;margin:0 auto;padding:48px 16px 0}.reels div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.reels video{width:100%;height:auto;aspect-ratio:9/16;border-radius:14px;background:var(--night);display:block}
+</style>
 </head>
 <body>
 <header>
@@ -76,6 +77,10 @@ main a{display:inline-block;min-height:44px;line-height:44px}</style>
 </div>
 </header>
 <div class="shots"><picture><source type="image/avif" srcset="../img/jp-1.avif"><source type="image/webp" srcset="../img/jp-1.webp"><img src="../img/jp-1.jpg" width="506" height="1100" alt="あの頃のデジカメになったiPhone" decoding="async" fetchpriority="high"></picture><picture><source type="image/avif" srcset="../img/jp-2.avif"><source type="image/webp" srcset="../img/jp-2.webp"><img src="../img/jp-2.jpg" width="506" height="1100" alt="撮られる友だちも外側の画面でポーズ" decoding="async" loading="lazy"></picture><picture><source type="image/avif" srcset="../img/jp-3.avif"><source type="image/webp" srcset="../img/jp-3.webp"><img src="../img/jp-3.jpg" width="506" height="1100" alt="7台のカメラ" decoding="async" loading="lazy"></picture><picture><source type="image/avif" srcset="../img/jp-6.avif"><source type="image/webp" srcset="../img/jp-6.webp"><img src="../img/jp-6.jpg" width="506" height="1100" alt="ステッカーとペンでデコ" decoding="async" loading="lazy"></picture></div>
+<section class="reels">
+<h2>15秒の動画</h2>
+<div><video controls muted playsinline preload="none" width="720" height="1280" poster="../video/ja-1.jpg" src="../video/ja-1.mp4" aria-label="iPhoneがあの頃のデジカメになる動画"></video><video controls muted playsinline preload="none" width="720" height="1280" poster="../video/ja-2.jpg" src="../video/ja-2.mp4" aria-label="友だちと4カットを撮ってデコる動画"></video></div>
+</section>
 <main>
 
 <section lang="ja">
